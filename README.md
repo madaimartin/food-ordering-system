@@ -10,8 +10,8 @@ orders and update their status.
 
 ## Technologies
 
-- Java 17
-- Spring Boot
+- Java 21
+- Spring Boot 4.1.0
 - Spring Web MVC
 - Spring Data JPA / Hibernate
 - Spring Security
